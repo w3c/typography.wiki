@@ -1,6 +1,4 @@
-Arabic script
 
-(Urdu)
 
 ![](https://github.com/w3c/typography/blob/gh-pages/samples/text-decoration/urdu/underline_001.jpg)
 
