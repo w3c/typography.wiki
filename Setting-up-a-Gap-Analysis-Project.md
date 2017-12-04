@@ -36,7 +36,7 @@ The focus is primarily on support for modern usage. There may also be features o
 
 The current format used for a gap-analysis report is that used for the [preliminary review of Amharic/Tigriña](https://w3c.github.io/typography/gap-analysis/index?data=ethi). Data is added to [a .json file](https://w3c.github.io/typography/gap-analysis/ethi.js), which is then read by a template file for display. The Amharic/Tigriña page is only a preliminary review, and a proper review may contain more details and links. The formal description of the requirements, however, will be done in a separate document described in the next section.
 
-A task force can have more than one gap-analysis report (for instance, an Indic task force may have separate gap-analysis documents per script). Where there are differences in the same report that are language-specific (eg. Hindi is different than Marathi), the report should clearly identify the language under discussion.
+Gap analysis reports address one or more languages, rather than scripts. A task force can have more than one gap-analysis report (for instance, an Indic task force may have separate gap-analysis documents per script). Where there are differences in the same report that are language-specific (eg. Hindi is different than Marathi), the report should clearly identify the language under discussion.
 
 The keyword used to indicate priority should NOT describe how badly broken a feature is. Instead, it should describe the impact of the lack of that feature on the language user.
 
