@@ -69,3 +69,7 @@ When the lreq document reaches a sufficient level of stability, it should be con
 Having identified needed features, and documented the requirements, the group should begin raising requests for the features to be supported in specifications and in applications. The W3C has [a tracking system](http://w3c.github.io/i18n-activity/textlayout/) that can be used to track such requests and their ensuing discussions. 
 
 [Read a summary of how](https://github.com/w3c/i18n-discuss/wiki/Analysing-support-for-text-layout-on-the-Web) the work interacts with other aspects of the work of the Internationalization Working Group, and how the feature categorisation is used throughout a number of different areas.
+
+## Oversight
+
+The group and its chairs will be supported by the chair of the W3C i18n IG, and the W3C i18n WG.  The W3C i18n lead will, as mentioned earlier, set up the group, and its repos, and mailing lists, and offer advice to the group on how to move forward.  The W3C i18n WG will publish the lreq documents to W3C space.
