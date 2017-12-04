@@ -14,6 +14,8 @@ The first step in creating a task force is for the participants to define its sc
 
 Each task force is set up under the W3C Internationalization Interest Group. It has one or more chairs designated, and a pool of experts who are committed to help doing the actual work. Task force members are expected to actively contribute by creating content, doing reviews, providing regular advice, creating tests, etc.
 
+Other people can follow the work and send comments by subscribing to the task force mailing list or github repos.
+
 A proposal for a new task force should begin by developing a charter. This charter doesn't need review by W3C management, and can be changed at any time. Its main purpose is to communicate the goals and intentions of the group so that there is a common understanding and agreement about how they will work together. Participants joining the group must read and agree to abide by the charter, which mentions things such as the scope of the work, and how the group will communicate, as well as IP commitments and expected behaviour of group members. 
 
 The W3C i18n lead performs the mechanics of setting up the task force structure, and adding participants to the group, but the group chairs and current group members are responsible for proposing and recruiting new participants. The W3C i18n lead will also set up repositories, with template documents and directory structures.
