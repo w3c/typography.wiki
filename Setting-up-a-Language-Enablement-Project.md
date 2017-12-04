@@ -1,4 +1,4 @@
-This document explains how to set up and conduct work at the W3C that looks at how well a language or set of languages is supported on the Web in terms of text layout, and create proposals for improving support. Such work allows us to understand which languages need attention, and what specifically needs to be addressed, in order to enable users to have a satisfactory experience when creating content for the Web in general and for digital publishing in particular.
+This document explains how to set up and work on a language enablement project at the W3C. Language enablement projects look at how well a language or set of languages is supported on the Web in terms of text layout, and creates proposals for improving support where needed. Such work allows us to understand which languages need attention, and what specifically needs to be addressed, so that users have a satisfactory experience when creating content for the Web in general and for digital publishing in particular.
 
 There are two levels on which a gap-analysis can be done.
 
