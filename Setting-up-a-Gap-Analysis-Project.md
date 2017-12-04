@@ -40,7 +40,7 @@ Gap analysis reports address one or more languages, rather than scripts. A task 
 
 The keyword used to indicate priority should NOT describe how badly broken a feature is. Instead, it should describe the impact of the lack of that feature on the language user.
 
-Information from the gap analysis will be summarised on [the overall language matrix](https://w3c.github.io/typography/gap-analysis/index?data=ethi) by the Internationalization Working Group.
+Information from the gap analysis will be summarised on [the overall language matrix](https://w3c.github.io/typography/gap-analysis/language-matrix.html) by the Internationalization Working Group.
 
 ### Tests
 
