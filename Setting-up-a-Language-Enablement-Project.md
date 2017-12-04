@@ -1,5 +1,3 @@
-# Setting up a Language Enablement Project
-
 This document explains how to set up and conduct work at the W3C that looks at how well a language or set of languages is supported on the Web in terms of text layout, and create proposals for improving support. Such work allows us to understand which languages need attention, and what specifically needs to be addressed, in order to enable users to have a satisfactory experience when creating content for the Web in general and for digital publishing in particular.
 
 There are two levels on which a gap-analysis can be done.
@@ -38,13 +36,13 @@ The group reviews the features listed in the language matrix, for the languages 
 
 The focus is primarily on support for modern usage. There may also be features of the writing system for a given language that exist but are not really needed on the Web: those do not need to be reported on.
 
-The current format used for a gap-analysis report is that used for the preliminary review of Amharic/Tigriña. Data is added to a .json file, which is then read by a template file for display. The Amharic/Tigriña page is only a preliminary review, and a proper review may contain more details and links. The formal description of the requirements, however, will be done in a separate document described in the next section.
+The current format used for a gap-analysis report is that used for the [preliminary review of Amharic/Tigriña](https://w3c.github.io/typography/gap-analysis/index?data=ethi). Data is added to [a .json file](https://w3c.github.io/typography/gap-analysis/ethi.js), which is then read by a template file for display. The Amharic/Tigriña page is only a preliminary review, and a proper review may contain more details and links. The formal description of the requirements, however, will be done in a separate document described in the next section.
 
 A task force can have more than one gap-analysis report (for instance, an Indic task force may have separate gap-analysis documents per script). Where there are differences in the same report that are language-specific (eg. Hindi is different than Marathi), the report should clearly identify the language under discussion.
 
 The keyword used to indicate priority should NOT describe how badly broken a feature is. Instead, it should describe the impact of the lack of that feature on the language user.
 
-Information from the gap analysis will be summarised on the overall language matrix by the Internationalization Working Group.
+Information from the gap analysis will be summarised on [the overall language matrix](https://w3c.github.io/typography/gap-analysis/index?data=ethi) by the Internationalization Working Group.
 
 ### Tests
 
@@ -60,11 +58,11 @@ The lreq document should contain no reference to a particular technology (for ex
 
 The lreq document should contain plenty of illustrations and examples. It should also be quite specific about how the writing system works. For example, when dealing with initial letter styling (eg. drop caps in English), it should describe the normal size of the initial letter relative to the adjacent text and how ascenders/descenders and diacritics are handled, the anchor points for top and bottom of the letter relative to the adjacent text and whether it should connect (eg. for arabic or hindi), what to do if there is punctuation (such as an opening quote), how syllabic structures are addressed, whether initial letters are typically dropped, sunken or raised, whether boxes or background colouring are used around the character, and how the adjacent text adapts itself (if relevant) to the shape of the highlighted initial, and so on. In other words, rather than simply state that a feature is used and give a picture of it, the document should explain how implementers or spec writers should support the feature (without being technology specific!).
 
-A good model for an lreq document is the Requirements for Japanese Text Layout (jlreq) document.
+A good model for an lreq document is the [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/) (jlreq) document.
 
 The minimal requirement, when writing the lreq document, should be to describe the requirements for needed features. However, if there is sufficient bandwidth in the group, the document can also describe other features of the writing system. It is also useful to have an introductory section that gives a high level overview of how the writing system works for the languages in question.
 
-The group should also check whether there are existing queries relevant to the language they are addressing, and if so, try to include information that addresses those queries.
+The group should also check [whether there are existing queries](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request) relevant to the language they are addressing, and if so, try to include information that addresses those queries.
 
 When the lreq document reaches a sufficient level of stability, it should be converted to a First Public Working Draft (FPWD) on the W3C site. The W3C Internationalization Working Group will publish the document if they are satisfied after an initial review. Publication as a FPWD invites wide review of the information so far available. Additional wide reviews can be initiated as more information is added. The editor's version of the document is maintained in github, but after FPWD, there should be a snapshot on the w3.org/TR/ location that is regularly synchronised with the editor's copy (using Echidna). The final goal for this document is to be published as a Working Group Note (by the W3C Internationalization Working Group).
 
@@ -72,4 +70,4 @@ When the lreq document reaches a sufficient level of stability, it should be con
 
 Having identified needed features, and documented the requirements, the group should begin raising requests for the features to be supported in specifications and in applications. The W3C has a tracking system that can be used to track such requests and their ensuing discussions. 
 
-Read a summary of how the work interacts with other aspects of the work of the Internationalization Working Group, and how the feature categorisation is used throughout a number of different areas.
+[Read a summary of how](https://github.com/w3c/i18n-discuss/wiki/Analysing-support-for-text-layout-on-the-Web) the work interacts with other aspects of the work of the Internationalization Working Group, and how the feature categorisation is used throughout a number of different areas.
