@@ -36,6 +36,8 @@ The focus is primarily on support for modern usage. There may also be features o
 
 A template for the gap analysis report can be obtained from the W3C staff contact. See an example for a [preliminary review of Amharic/Tigriña](https://w3c.github.io/elreq/gap-analysis/). Using the template is simple: just add a class name to each section to indicate the impact, and then write the text using HTML markup within the section. The Amharic/Tigriña page is only a preliminary review, and a proper review may contain more details and links. The formal description of the requirements, however, will be done in a separate document described in the next section.
 
+The gap analysis report should be quite specific about what is not supported by browsers or e-readers, so that bugs and actions can be raised.  It should ideally include links to tests and/or screen snaps to illustrate the failures described. It should also mention specifically which applications or browsers, and which versions, fail to support the expected behaviour.
+
 Gap analysis reports address one or more languages, rather than scripts. A task force can have more than one gap-analysis report (for instance, an Indic task force may have separate gap-analysis documents per script). Where there are differences in the same report that are language-specific (eg. Hindi is different than Marathi), the report should clearly identify the language under discussion.
 
 The keyword used to indicate priority should NOT describe how badly broken a feature is. Instead, it should describe the impact of the lack of that feature on the language user.
@@ -46,7 +48,7 @@ Information from the gap analysis will be summarised on [the overall language ma
 
 Task force participants are encouraged to create tests to show how features are missing. These tests can then be re-used later to establish whether, or to demonstrate that, the feature is supported.
 
-Tests should follow the pattern required for the Web Platform Tests initiative. There should be one file per test, and each test should have an assertion that indicates what is being tested, and a description of how to determine whether the test has passed.
+Tests should ideally follow the pattern required for the Web Platform Tests initiative. There should be one file per test, and each test should have an assertion that indicates what is being tested, and a description of how to determine whether the test has passed.
 
 ### Layout requirements document
 
@@ -54,11 +56,11 @@ Wherever it is found that a feature is unsupported, the requirements for that fe
 
 The lreq document should contain no reference to a particular technology (for example, it should not say "CSS does/doesn't do such and such"). It should be technology agnostic, so that it will be evergreen.
 
-The lreq document should contain plenty of illustrations and examples. It should also be quite specific about how the writing system works. For example, when dealing with initial letter styling (eg. drop caps in English), it should describe the normal size of the initial letter relative to the adjacent text and how ascenders/descenders and diacritics are handled, the anchor points for top and bottom of the letter relative to the adjacent text and whether it should connect (eg. for arabic or hindi), what to do if there is punctuation (such as an opening quote), how syllabic structures are addressed, whether initial letters are typically dropped, sunken or raised, whether boxes or background colouring are used around the character, and how the adjacent text adapts itself (if relevant) to the shape of the highlighted initial, and so on. In other words, rather than simply state that a feature is used and give a picture of it, the document should explain how implementers or spec writers should support the feature (without being technology specific!).
+The lreq document should contain plenty of illustrations and examples. It should also be quite specific about how the writing system works. For example, when dealing with initial letter styling (eg. drop caps in English), it should describe the normal size of the initial letter relative to the adjacent text and how ascenders/descenders and diacritics are handled, the anchor points for top and bottom of the letter relative to the adjacent text and whether it should connect (eg. for arabic or hindi), what to do if there is punctuation (such as an opening quote), how syllabic structures are addressed, whether initial letters are typically dropped, sunken or raised, whether boxes or background colouring are used around the character, and how the adjacent text adapts itself (if relevant) to the shape of the highlighted initial, and so on. In other words, rather than simply state that a feature is used and give a picture of it, the document should explain clearly what the feature should look like when implementers or spec writers create support for it (without being technology specific!). It shouldn't, however, attempt to tell the latter how to create the effect described.
 
 A good model for an lreq document is the [Requirements for Japanese Text Layout](https://w3c.github.io/jlreq/) (jlreq) document.
 
-The minimal requirement, when writing the lreq document, should be to describe the requirements for needed features. However, if there is sufficient bandwidth in the group, the document can also describe other features of the writing system. It is also useful to have an introductory section that gives a high level overview of how the writing system works for the languages in question.
+The minimal requirement, when writing the lreq document, should be to describe the requirements for features needing support per the gap analysis. However, if there is sufficient bandwidth in the group, the document can also describe other features of the writing system. It is also useful to have an introductory section that gives a high level overview of how the writing system works for the languages in question.
 
 The group should also check [whether there are existing queries](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request) relevant to the language they are addressing, and if so, try to include information that addresses those queries.
 
