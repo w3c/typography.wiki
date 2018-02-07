@@ -28,13 +28,13 @@ The group should aim to hold a meeting, either face-to-face or via telecon, at l
 
 The task force should aim to do the following.
 
-### The gap-analysis report page
+### The gap-analysis report
 
 The group reviews the features listed in the language matrix, for the languages in scope, in order to determine what features are missing, and for those, the impact of that failure on the user. The features reported on should include those commonly required on a regular basis for Web content, and those needed for rendering beyond the basic expectations, ie. at the level of usage in high-quality books (excluding "art books") or magazines in the culture. 
 
 The focus is primarily on support for modern usage. There may also be features of the writing system for a given language that exist but are not really needed on the Web: those do not need to be reported on.
 
-The current format used for a gap-analysis report is that used for the [preliminary review of Amharic/Tigriña](https://w3c.github.io/typography/gap-analysis/index?data=ethi). Data is added to [a .json file](https://w3c.github.io/typography/gap-analysis/ethi.js), which is then read by a template file for display. The Amharic/Tigriña page is only a preliminary review, and a proper review may contain more details and links. The formal description of the requirements, however, will be done in a separate document described in the next section.
+A template for the gap analysis report can be obtained from the W3C staff contact. See an example for a [preliminary review of Amharic/Tigriña](https://w3c.github.io/elreq/gap-analysis/). Using the template is simple: just add a class name to each section to indicate the impact, and then write the text using HTML markup within the section. The Amharic/Tigriña page is only a preliminary review, and a proper review may contain more details and links. The formal description of the requirements, however, will be done in a separate document described in the next section.
 
 Gap analysis reports address one or more languages, rather than scripts. A task force can have more than one gap-analysis report (for instance, an Indic task force may have separate gap-analysis documents per script). Where there are differences in the same report that are language-specific (eg. Hindi is different than Marathi), the report should clearly identify the language under discussion.
 
