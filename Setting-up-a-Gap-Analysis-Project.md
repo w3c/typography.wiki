@@ -75,3 +75,9 @@ Having identified needed features, and documented the requirements, the group sh
 ## Oversight
 
 The group and its chairs will be supported by the chair of the W3C i18n IG, and the W3C i18n WG.  The W3C i18n lead will, as mentioned earlier, set up the group, and its repos, and mailing lists, and offer advice to the group on how to move forward.  The W3C i18n WG will publish the lreq documents to W3C space.
+
+
+## Related links
+* [Analysing support for text layout on the Web](https://github.com/w3c/i18n-discuss/wiki/Analysing-support-for-text-layout-on-the-Web)
+* [Internationalization support on the Web(language matrix)](https://w3c.github.io/typography/gap-analysis/language-matrix.html)
+* [Overview of language enablement work in progress](https://www.w3.org/International/layout)
