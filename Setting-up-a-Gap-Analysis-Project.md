@@ -4,7 +4,7 @@ There are two levels on which a gap-analysis can be done.
 
 1. A preliminary review: typically done quickly by one or two people, in order to give a rough idea of what to expect from a proper gap-analysis. It doesn’t contain validated information and may be short on detail.
 
-2. A layout task force. This is the real gap analysis project, and it brings together experts for a given language or set of languages to discuss and work together. W3C already has an framework and set of procedures for establishing and running such task forces.
+2. A layout task force. This is the real gap analysis project, and it brings together experts for a given language or set of languages to discuss and work together. W3C already has an framework and set of procedures for establishing and running such task forces. Some task forces work in their native language, although the information needs to be communicated in English for consumption by the worldwide community.
 
 ## Choosing the languages 
 
