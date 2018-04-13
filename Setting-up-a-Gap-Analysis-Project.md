@@ -6,6 +6,7 @@ There are two levels on which a gap-analysis can be done.
 
 2. A layout task force. This is the real gap analysis project, and it brings together experts for a given language or set of languages to discuss and work together. W3C already has an framework and set of procedures for establishing and running such task forces. Some task forces work in their native language, although the information needs to be communicated in English for consumption by the worldwide community.
 
+For more detailed guidance, see also [Stages in the development of layout information](https://github.com/w3c/typography/wiki/Stages-in-the-development-of-layout-information).
 ## Choosing the languages 
 
 The first step in creating a task force is for the participants to define its scope in terms of what languages it will cover. If the task force plans to work on more than one language there should be some relationship between the languages or the communities represented, that provides some cohesion for the group. The set of languages may begin small, in order to be manageable, and grow later.
