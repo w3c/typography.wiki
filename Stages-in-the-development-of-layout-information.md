@@ -34,6 +34,8 @@ Tests are especially useful if they can also be used to test fixes that have bee
 
 When providing evidence, either via images or tests, you should summarise the evidence in the gap-analysis document, and include information about what browsers, platforms, devices, etc experience the problem.
 
+**Note** that the Internationalization WG already has many tests which may be relevant. In addition to the tests themselves, there are pages showing results for major browsers. If one or more tests fit the bill, then link to the test results page from the gap-analysis document.  For example, there is a [test results page for initial-letter styling in Devanagari text](https://w3c.github.io/i18n-tests/results/first-letter#devanagari). For a list of all available tests, see [the overview page](https://w3c.github.io/i18n-tests/).
+
 ## Check the W3C specifications
 
 While documenting an issue, go and check whether a solution for that issue is already proposed in the CSS, HTML or other spec.
