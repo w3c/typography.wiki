@@ -22,7 +22,7 @@ A proposal for a new task force should begin by developing a charter. This chart
 
 The W3C i18n lead performs the mechanics of setting up the task force structure, and adding participants to the group, but the group chairs and current group members are responsible for proposing and recruiting new participants. The W3C i18n lead will also set up repositories, with template documents and directory structures.
 
-Typically, each task force will have a github repository and a couple of email lists. Most of the technical discussion should take place using github issues. An archived email list is available for administrative posts (eg. meeting agenda), and another for other occasional use (esp. sending out meeting minutes). The W3C i18n lead will also set up a notifications system that will send daily (and weekly, if desired) digests to the mailing list, summarising changes to issues and pull requests over the previous 24 hours.
+Typically, each task force will have a github repository and a couple of email lists. The technical discussion should take place using github issues. An archived email list is available for administrative posts (eg. meeting agenda), and another for other occasional use (esp. sending out meeting minutes). The W3C i18n lead will also set up a notifications system that will send daily (and weekly, if desired) digests to the mailing list, summarising changes to issues and pull requests over the previous 24 hours.
 
 The group should aim to hold a meeting, either face-to-face or via telecon, at least once a month, but preferably more often. Groups that do not hold regular meetings typically fall into inactivity quite quickly.
 
@@ -50,7 +50,11 @@ Information from the gap analysis will be summarised on [the overall language ma
 
 Task force participants are encouraged to create tests to show how features are missing. These tests can then be re-used later to establish whether, or to demonstrate that, the feature is supported.
 
-Tests should ideally follow the pattern required for the Web Platform Tests initiative. There should be one file per test, and each test should have an assertion that indicates what is being tested, and a description of how to determine whether the test has passed.
+The language enablement framework provides for the creation of interactive exploratory tests, which are very simple to set up and record.  This approach is likely to be most useful for the gap-analysis work.
+
+Tests may also follow the pattern required for the Web Platform Tests initiative. There should be one file per test, and each test should have an assertion that indicates what is being tested, and a description of how to determine whether the test has passed.
+
+For explanations of how to create both types of test, see [Writing i18n tests](https://github.com/w3c/i18n-tests/wiki/Writing-i18n-tests).
 
 ### Layout requirements document
 
@@ -80,6 +84,7 @@ The group and its chairs will be supported by the chair of the W3C i18n IG, and 
 
 
 ## Related links
+* [How to contribute to a Language Enablement group](https://w3c.github.io/i18n-activity/guidelines/le-participation)
 * [How to contribute to a gap-analysis document](https://github.com/w3c/typography/blob/gh-pages/gap-analysis/HOWTO.md)
 * [Analysing support for text layout on the Web](https://github.com/w3c/i18n-discuss/wiki/Analysing-support-for-text-layout-on-the-Web)
 * [Internationalization support on the Web(language matrix)](https://w3c.github.io/typography/gap-analysis/language-matrix.html)
