@@ -68,8 +68,6 @@ A good model for an lreq document is the [Requirements for Japanese Text Layout]
 
 The minimal requirement, when writing the lreq document, should be to describe the requirements for features needing support per the gap analysis. However, if there is sufficient bandwidth in the group, the document can also describe other features of the writing system. It is also useful to have an introductory section that gives a high level overview of how the writing system works for the languages in question.
 
-The group should also check [whether there are existing queries](http://w3c.github.io/i18n-activity/textlayout/?filter=type-info-request) relevant to the language they are addressing, and if so, try to include information that addresses those queries.
-
 When the lreq document reaches a sufficient level of stability, it should be converted to a First Public Working Draft (FPWD) on the W3C site. The W3C Internationalization Working Group will publish the document if they are satisfied after an initial review. Publication as a FPWD invites wide review of the information so far available. Additional wide reviews can be initiated as more information is added. The editor's version of the document is maintained in github, but after FPWD, there should be a snapshot on the w3.org/TR/ location that is regularly synchronised with the editor's copy (using Echidna). The final goal for this document is to be published as a Working Group Note (by the W3C Internationalization Working Group).
 
 ### Follow up
