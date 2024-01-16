@@ -86,4 +86,4 @@ The group and its chairs will be supported by the chair of the W3C i18n IG, and 
 * [How to contribute to a gap-analysis document](https://w3c.github.io/i18n-drafts/pages/documenting_gaps)
 * [Analysing support for text layout on the Web](https://github.com/w3c/i18n-discuss/wiki/Analysing-support-for-text-layout-on-the-Web)
 * [Internationalization support on the Web (language matrix)](https://w3c.github.io/typography/gap-analysis/language-matrix.html)
-* [Overview of language enablement work in progress](https://www.w3.org/International/layout)
+* [Overview of language enablement work in progress](https://www.w3.org/International/i18n-drafts/nav/languagedev)
